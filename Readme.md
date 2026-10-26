@@ -363,23 +363,6 @@ Com a aplicação em execução, abra a URL indicada no terminal para acessar a 
 
 ---
 
-☁️ Deploy
-
-A aplicação está preparada para execução em ambiente de produção utilizando:
-
-GitHub
-   │
-   ▼
-Render
-   │
-   ├── DragTeamAPI
-   │
-   └── PostgreSQL
-
-Durante o processo de deploy, foi realizada a migração do banco originalmente utilizado no projeto para PostgreSQL, além da configuração das migrations no banco de produção.
-
----
-
 🧪 Testes
 
 A API pode ser testada através do Swagger, permitindo executar requisições diretamente pela interface da documentação.
@@ -390,39 +373,6 @@ Também fazem parte dos estudos do projeto conceitos relacionados a testes autom
 - Testes unitários
 - Testes de serviços
 - Testes de endpoints
-
----
-
-📚 Principais aprendizados
-
-Este projeto foi desenvolvido também como uma forma de aprofundar conhecimentos em desenvolvimento backend.
-
-Entre os principais aprendizados estão:
-
-- Desenvolvimento de APIs REST;
-- C# e ASP.NET Core;
-- Entity Framework Core;
-- PostgreSQL;
-- Modelagem de dados relacionais;
-- Migrations;
-- Dependency Injection;
-- Repository Pattern;
-- DTOs;
-- Docker;
-- Variáveis de ambiente;
-- User Secrets;
-- Deploy em cloud;
-- Diagnóstico de erros em produção;
-- Integração entre aplicação, banco de dados e infraestrutura.
-
-Um dos desafios encontrados durante o deploy foi o erro:
-
-relation "Teams" does not exist
-
-A API conseguia se conectar ao PostgreSQL, porém as migrations ainda não haviam sido aplicadas ao banco de produção.
-
-A investigação através dos logs e do Entity Framework Core permitiu identificar que as migrations estavam pendentes e aplicar o schema corretamente.
-
 ---
 
 📈 Próximos passos
@@ -445,7 +395,7 @@ Algumas melhorias planejadas para o projeto:
 
 ## 👩‍💻 Autora
 
-<div align="center">Bruna Fasani - FullStack .NET Developer 👩‍💻
+<div align="center"> Bruna Fasani - Full Stack .NET Developer 👩‍💻
 
 <br><a href="https://github.com/Bru-Fasani">
   <img src="https://img.shields.io/badge/GitHub-Bru--Fasani-181717?style=for-the-badge&logo=github" />
