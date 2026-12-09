@@ -393,9 +393,9 @@ Algumas melhorias planejadas para o projeto:
 
 ---
 
-## 👩‍💻 Autora
+##  Autor
 
-<div align="center"> Bruna Fasani - Full Stack .NET Developer 👩‍💻
+<div align="center"> Bruno Fasani - .NET Developer 👩‍💻
 
 <br><a href="https://github.com/Bru-Fasani">
   <img src="https://img.shields.io/badge/GitHub-Bru--Fasani-181717?style=for-the-badge&logo=github" />
