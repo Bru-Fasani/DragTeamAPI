@@ -363,35 +363,6 @@ Com a aplicação em execução, abra a URL indicada no terminal para acessar a 
 
 ---
 
-🧪 Testes
-
-A API pode ser testada através do Swagger, permitindo executar requisições diretamente pela interface da documentação.
-
-Também fazem parte dos estudos do projeto conceitos relacionados a testes automatizados utilizando:
-
-- xUnit
-- Testes unitários
-- Testes de serviços
-- Testes de endpoints
----
-
-📈 Próximos passos
-
-Algumas melhorias planejadas para o projeto:
-
-- [ ] Implementar autenticação e autorização com JWT;
-- [ ] Adicionar validações mais robustas;
-- [ ] Implementar testes unitários;
-- [ ] Implementar testes de integração;
-- [ ] Melhorar tratamento global de exceções;
-- [ ] Adicionar logging estruturado;
-- [ ] Implementar paginação;
-- [ ] Adicionar filtros e ordenação;
-- [ ] Criar documentação mais completa dos endpoints;
-- [ ] Implementar CI/CD;
-- [ ] Melhorar observabilidade da aplicação.
-
----
 
 ##  Autor
 
